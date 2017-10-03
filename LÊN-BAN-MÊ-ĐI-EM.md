@@ -3,7 +3,8 @@ Thơ: [đặc sản ban mê](http://dacsanbanme.net)
 Mời em đến Ban Mê mùa quỳ nở.    
 Ngắm sắc trời trăn trở chớm vào đông.      
 Mây lang thang nhuộm chút nắng thêm hồng.   
-Như dải lụa từng buông vòng đây đó.   
+Như dải lụa từng buông vòng đây đó.
+![rượu cần tây nguyên](https://lh3.googleusercontent.com/-1kXR-0c3OYc/WEfUAKwNc-I/AAAAAAAABlM/YihGX-1uQlw5D4WUsUvpvLHR1TkaPFD2QCL0B/w530-d-h354-p-rw/ruou-can-tay-nguyen-tai-quan-phu-nhuan-tphcm.jpg)   
 Dưới sườn núi cà phê đang chín đỏ.    
 Người và xe từng lối ngõ rộn ràng.   
 Chim chuyền cành líu lo hót lừng vang.   
