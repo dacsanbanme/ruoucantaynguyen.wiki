@@ -1,6 +1,6 @@
 ## LÊN BAN MÊ ĐI EM   
 Thơ: [đặc sản ban mê](http://dacsanbanme.net)  
-Mời anh đến Ban Mê mùa quỳ nở.    
+Mời em đến Ban Mê mùa quỳ nở.    
 Ngắm sắc trời trăn trở chớm vào đông.      
 Mây lang thang nhuộm chút nắng thêm hồng.   
 Như dải lụa từng buông vòng đây đó.   
@@ -16,7 +16,7 @@ Hồn thổn thức nụ hôn nồng cháy bỏng.
 Để tim này trông ngóng một bờ vai.    
 Mang yêu thương sưởi ấm những đêm dài.    
 Đem hạnh phúc xây tương lai nhỏ bé.   
-Lên Tây Nguyên cùng với em anh nhé.    
+Lên Tây Nguyên cùng với anh em nhé.    
 Ngắm hoa quỳ nở hé đón bình minh.    
 Tựa vào nhau sưởi ấm trái tim mình.    
 Nắm chặt tay nguyện xây tình mơ đẹp.   
